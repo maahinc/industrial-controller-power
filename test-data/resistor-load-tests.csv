@@ -1,0 +1,17 @@
+id,input_V,external_load,out_5V_V,out_3V3_V,input_A
+RL01,12,"No external load",4.900,3.302,0.003
+RL02,12,"220 Ω on 5 V only",4.900,3.300,0.014
+RL03,12,"150 Ω on 3.3 V only",4.900,3.300,0.019
+RL04,12,"Both resistors",4.900,3.300,0.030
+RL05,8,"No external load",4.900,3.300,0.004
+RL06,8,"220 Ω on 5 V only",4.900,3.300,0.020
+RL07,8,"150 Ω on 3.3 V only",4.900,3.300,0.026
+RL08,8,"Both resistors",4.900,3.300,0.043
+RL09,24,"No external load",4.900,3.300,0.003
+RL10,24,"220 Ω on 5 V only",4.900,3.300,0.009
+RL11,24,"150 Ω on 3.3 V only",4.900,3.300,0.012
+RL12,24,"Both resistors",4.900,3.300,0.018
+RL13,30,"No external load",4.900,3.300,0.003
+RL14,30,"220 Ω on 5 V only",4.900,3.300,0.008
+RL15,30,"150 Ω on 3.3 V only",4.900,3.300,0.010
+RL16,30,"Both resistors",4.900,3.300,0.015
