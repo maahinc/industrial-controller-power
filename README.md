@@ -85,8 +85,6 @@ Full data: [`test-data/`](test-data/)
 - [x] Undervoltage shutdown confirmed
 - [ ] Replace the 24 V converter IC and test it at full load
 - [ ] Measure backlight current with the real LCD
-- [ ] Overvoltage, reverse-polarity, overload and surge tests
-- [ ] Ripple, load-step and thermal measurements
 
 ## Repository contents
 
