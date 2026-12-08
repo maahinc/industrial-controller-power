@@ -2,7 +2,7 @@
 
 A custom 4-layer power PCB for an industrial process controller. It turns an 8–30 VDC input into protected 5 V, 3.3 V and 24 V rails and a constant-current LCD backlight supply.
 
-Senior capstone (ECEN 403), Texas A&M University · Team 24 · Fall 2026
+Senior capstone (ECEN 403), Texas A&M University · Fall 2026
 **Maahin Chudasama** — team lead and power subsystem owner
 
 ![Assembled power board on the bench](images/assembled-board.jpg)
