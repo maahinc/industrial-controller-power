@@ -49,6 +49,12 @@ I designed, built and tested the power delivery board. My work covered:
 |---|---|
 | ![3D render](images/pcb-3d-render.jpg) | ![Copper layout](images/pcb-copper-layout.jpg) |
 
+## Schematics
+
+**[View the full schematic (PDF)](hardware/Industrial_Controller_Schematics.pdf)**
+
+It covers the input protection, the 5 V and 3.3 V regulators, the LCD backlight driver and the 24 V buck-boost.
+
 ## Test results
 
 Test equipment: a two-channel electronic load in constant-current mode, bench supplies, a digital multimeter and an oscilloscope. Acceptance windows were ±5% (4.75–5.25 V and 3.135–3.465 V).
